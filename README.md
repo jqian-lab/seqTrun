@@ -70,7 +70,7 @@ by each method.
 
 * Betensky, R. A., Qian, J. and Hou, J. (2023). Nonparametric and semiparametric
   estimation with sequentially truncated survival data. *Biometrics*,
-  79(2), 1000–1013.
+  79(2), 1000–1013. [doi:10.1111/biom.13678](https://doi.org/10.1111/biom.13678).
 * Qian, J., Parner, E. T., Overgaard, M. and Betensky, R. A. (2026).
   Pseudo-observation regression for sequentially truncated data. *Biometrics*,
   82(2), ujag084. [doi:10.1093/biomtc/ujag084](https://doi.org/10.1093/biomtc/ujag084).
