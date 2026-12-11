@@ -18,8 +18,10 @@ authors:
     affiliation: University of Massachusetts Amherst
   - family-names: Hou
     given-names: Jingyao
+    affiliation: University of Massachusetts Amherst
   - family-names: Betensky
     given-names: Rebecca A.
+    affiliation: New York University
 version: 0.2.0
 date-released: "2026-12-11"
 license: GPL-3.0-or-later
